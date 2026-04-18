@@ -1,0 +1,5 @@
+OTHER SOFTWARE REQUIREMENTS
+
+- Python 3.8 or higher (to run the application and server)
+- Web Browser like Chrome, Edge, or Firefox (to access the application interface)
+- Pip (Python package installer to manage project dependencies)
